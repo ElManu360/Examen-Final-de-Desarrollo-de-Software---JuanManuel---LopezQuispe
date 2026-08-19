@@ -26,7 +26,7 @@ public class PerfilStepDefinitions {
         );
     }
 
-    @Cuando("presiona el botón atrás del sistema")
+    @Cuando("presiona el botón atrás del sissstema")
     public void presiona_el_boton_atras_del_sistema() {
         // Simula la tecla de retroceso nativa de Android
         theActorInTheSpotlight().attemptsTo(
@@ -41,3 +41,4 @@ public class PerfilStepDefinitions {
         );
     }
 }
+
