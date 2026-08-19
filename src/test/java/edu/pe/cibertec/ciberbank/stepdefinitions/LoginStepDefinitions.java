@@ -37,7 +37,6 @@ public class LoginStepDefinitions {
                 EsperarLaPantallaDeLogin.queSeMuestre()
         );
     }
-
     @Cuando("ingresa el usuario {string} y la contraseña {string}")
     public void ingresa_el_usuario_y_la_contrasena(String usuario, String clave) {
         theActorInTheSpotlight().attemptsTo(
